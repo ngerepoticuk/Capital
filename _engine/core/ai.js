@@ -2,7 +2,7 @@
    key gratis dari Google AI Studio). Modul panggil AI.ask(), tak sentuh API. */
 window.AI = (function () {
   function key() { return Store.get("apikey", ""); }
-  function model() { return (APP.ai && APP.ai.model) || "gemini-2.0-flash"; }
+  function model() { return (APP.ai && APP.ai.model) || "gemini-3.6-flash"; }
 
   async function gemini(k, o) {
     var url = "https://generativelanguage.googleapis.com/v1beta/models/" +
